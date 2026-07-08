@@ -1,0 +1,6 @@
+{
+  "name": "AICAIML Institute",
+  "description": "Advanced Intelligence & Machine Learning Institute academic portal. Features research updates, membership tier selections, abstract submissions, and conference calendars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
